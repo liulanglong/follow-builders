@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Builders Digest</title>
+<style>
+  body { margin:0; padding:0; background:#f4f4f5; color:#1f2328;
+         font-family:-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+         line-height:1.7; }
+  .wrap { max-width:560px; margin:0 auto; padding:24px 20px 40px; background:#ffffff; }
+  h1 { font-size:22px; line-height:1.3; margin:0 0 20px; padding-bottom:12px;
+       border-bottom:2px solid #111827; }
+  h2 { font-size:13px; letter-spacing:1.5px; color:#6b7280; text-transform:uppercase;
+       margin:28px 0 12px; }
+  .item { margin:0 0 22px; padding:0 0 22px; border-bottom:1px solid #eee; }
+  h3 { font-size:16px; margin:0 0 8px; color:#111827; }
+  p { margin:0 0 10px; font-size:15px; }
+  .link { margin:6px 0 0; }
+  a { color:#2563eb; text-decoration:none; }
+  a:hover { text-decoration:underline; }
+  .footer { margin-top:28px; font-size:13px; color:#9ca3af; }
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>AI Builders 日报 · 2026-11-28</h1>
+<h2>X / 推特</h2>
+
+<div class="item"><h3>Thariq (OpenAI 员工，前 Anthropic Claude Code 团队)</h3><p>他的核心观点是：模型评估不该用单一排行榜，而应该像 <span class="hl">RPG 属性面板</span>那样多维打分。他举例让 Claude 和 Codex 分别为同一条推文生成配图：Claude 画面更好看、思考更深入(+创造力、+耐力)，但 Codex 更忠于他的本意(+智慧、+对齐度)。这也意味着目前行业缺乏对应的多维 <span class="hl">evals</span> 体系，需要有人来做这件事。这条推文获得近 4800 赞，是当天讨论热度最高的技术观点之一。<a href="https://x.com/trq212/status/2126386932989210714">详情</a></p></div>
+
+<div class="item"><h3>Ryo Lu (设计师，曾任职 Cursor、Notion、Stripe)</h3><p>一篇刷屏的长文随笔，核心论点是：<span class="hl">递归自我改进</span>的竞赛并非不可避免，“竞赛是由一个个决策组成的”，有人批准预算、有人决定让下一个模型参与构建再下一个模型。他引用庄子“大知闲闲，小知閒閒”以及庖丁解牛的比喻：最好的厨师遇到最难的关节时反而会放慢速度，而今天构建这些系统的人正是“最棒的厨师”，正面临史上最硬的一个“关节”。他还反思自己搬到台北后在茶馆、大安区街头体验的“无用之用”正是他想守护的东西。此文获得 1700+ 赞。<a href="https://x.com/ryolu_/status/2126382660780167304">详情</a></p></div>
+
+<div class="item"><h3>Nikunj Kothari (FPV Ventures 合伙人)</h3><p>他炮轰了硅谷当下没人愿意谈的“最大悲剧”：一些初创公司把<span class="hl">转售 compute</span> 直接算进营收，不是做 inference，纯粹是倒卖算力给其他公司。他梳理了营收“注水”的演变路径：先是有 GMV 式低毛利营收，然后是负毛利的 inference，现在是直接转售算力，全部打包成漂亮的 <span class="hl">ARR</span>。他警告天真的投资人会照单全收、种子投资人会庆祝账面估值上涨，“但这种结局绝对好不了”。此推获得 700+ 赞。<a href="https://x.com/nikunj/status/2126326428522442812">详情</a></p></div>
+
+<div class="item"><h3>Aaron Levie (Box CEO)</h3><p>他把 AI 的<span class="hl">扩散挑战</span>一语道破：大多数人会停留在最初让他们惊艳的 AI 用例上，没有动力迈向下一个解锁更高生产力的层级。很多组织在“满意”于初步 AI 收益后就停下了，远没有达到让 agent 在后台自主干活、或用 agent swarm 解决复杂模糊问题的程度。原因在于落地 <span class="hl">agent 架构</span>的技术复杂度：系统工作、数据管道、MCP、安全，每一样都要啃下来，之后还要重新设计工作流。所以最早想明白的组织机会巨大，FDE 和专业服务市场也会因此爆发。<a href="https://x.com/levie/status/2126389098227376238">详情</a></p></div>
+
+<div class="item"><h3>Dan Shipper (Every CEO)</h3><p>针对大家看着 AI 能力指数曲线产生的敬畏与恐惧，他写了一篇文章解释：这些图表在<span class="hl">实验室内部</span>衡量 AI 能力是有效的，但拿来预测<span class="hl">人类工作的未来</span>则是无稽之谈。核心区分在于“能力增长曲线”和“真实世界的采纳曲线”根本不是一回事。文章链接见推文。<a href="https://x.com/danshipper/status/2126397711033438535">详情</a></p></div>
+
+<div class="item"><h3>Guillermo Rauch (Vercel CEO)</h3><p>两条动态：一是感叹“每一天都是突破日”，暗指当下 AI 进展之密集；二是分享一个有趣的实践：他喜欢让 agent 去调查并描述它们所处的“从未见过的模拟宇宙”，相当于用 prompt 探测模型的世界模型与自我认知，引发不少讨论。<a href="https://x.com/rauchg/status/2126503317786530105">详情</a></p></div>
+
+<div class="item"><h3>Matt Turck (FirstMark Capital VC，MAD Podcast 主持)</h3><p>他用感恩节做了一个生动类比：没有 agent 的感恩节是“食物昏迷、看 Netflix、太累”；有 agent 的感恩节是这一切之外还能发邮件约电工、完成黑五购物等等。把这个增量乘以<span class="hl">数百万人</span>的同样行为，<span class="hl">经济影响</span>就是巨大的，这就是 agent 加速经济的直观逻辑。<a href="https://x.com/mattturck/status/2126477464947892367">详情</a></p></div>
+
+<div class="item"><h3>Swyx (Latent Space 播客主理人，smol_ai)</h3><p>推荐了一场关于“neolab reinventions”的值得一看的演讲，讨论新一代 AI 实验室的变革动向，对关注行业格局变化的读者有参考价值。<a href="https://x.com/swyx/status/2126528882262348003">详情</a></p></div>
+
+<h2>播客</h2>
+
+<div class="item"><h3>Latent Space · Inside the AI Training Data Market — Gabe Greenberg, G2i</h3><p>The Takeaway: <span class="hl">人类数据</span>市场正从“众包标注”进化为“招募 staff 级工程师构建复杂数据集”的高端生意，而且需求方只有五六家前沿实验室。G2i CEO Gabe Greenberg 透露了惊人的增长数字：去年营收 1500 万美元，今年约 <span class="hl">1 亿美元</span>，没有 VC 背景且盈利，明年有望翻三倍。他复盘了行业剧变：2023-24 年的项目动辄 6000 名中级工程师做 gig work 式标注(这也解释了为什么模型爱说“delve”这类词)，如今则是少量资深工程师做有“品味”的复杂数据集。最劲爆的内幕是：只有一家实验室拥有真正成熟的自建 human data 团队；而曾被奉为行业标杆的 <span class="hl">SWE-bench</span>，本质上“是一个本科项目”，指令里甚至直接包含修 bug 的答案。他还点出一个反直觉原则：“任务太难就变成 evals，太容易就一文不值，必须刚好比模型现有能力高几步才可训练”。<a href="https://www.youtube.com/@LatentSpacePod">详情</a></p></div>
+
+<p class="footer">由 Follow Builders 技能自动生成 · <a href="https://github.com/zarazhangrui/follow-builders">详情</a></p>
+</div>
+</body>
+</html>
