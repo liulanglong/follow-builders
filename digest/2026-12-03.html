@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Builders Digest</title>
+<style>
+  body { margin:0; padding:0; background:#f4f4f5; color:#1f2328;
+         font-family:-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+         line-height:1.7; }
+  .wrap { max-width:560px; margin:0 auto; padding:24px 20px 40px; background:#ffffff; }
+  h1 { font-size:22px; line-height:1.3; margin:0 0 20px; padding-bottom:12px;
+       border-bottom:2px solid #111827; }
+  h2 { font-size:13px; letter-spacing:1.5px; color:#6b7280; text-transform:uppercase;
+       margin:28px 0 12px; }
+  .item { margin:0 0 22px; padding:0 0 22px; border-bottom:1px solid #eee; }
+  h3 { font-size:16px; margin:0 0 8px; color:#111827; }
+  p { margin:0 0 10px; font-size:15px; }
+  .link { margin:6px 0 0; }
+  a { color:#2563eb; text-decoration:none; }
+  a:hover { text-decoration:underline; }
+  .footer { margin-top:28px; font-size:13px; color:#9ca3af; }
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>AI Builders 日报 · 2026-12-02</h1>
+<h2>X / 推特</h2>
+<div class="item"><h3>Swyx (AI 工程师、Latent Space 播客主播、smol_ai 创始人)</h3><p>Swyx 的核心判断是：<span class="hl">Gemini Neon</span> 是他见过的最好的 performance engineer，速度快、知识全面，只需两条 prompt("find speed issues"和"fix for perf and perceived perf")就能做全面的性能优化，而且 $200/月基本不限量使用。不过他也指出 Neon 的 CUA(计算机使用能力)相比 Codex 还差一截。他另发了一条长推总结 AI/媒体应用变慢的 <span class="hl">8 大重复模式</span>：过度 code splitting 造成点击瀑布流、auth/DB 中间件对每个字节收税(媒体场景延迟放大 50 倍)、把不可变媒体当可变缓存导致反复 304 校验、启动时 useEffect 扇出、后台流量饿死前台交互、推理管线中的串行 I/O 与冷启动、热路径上重复支付多模态抽取成本，以及缺失感知性能脚手架(stale-while-revalidate、乐观 UI、渐进输出)。每一条都给出了症状和工程经验法则，是前端/全栈工程师值得收藏的清单。<a href="https://x.com/swyx/status/2127851987467444559">详情</a></p></div>
+<div class="item"><h3>Thariq Sipahutar (OpenAI 工程师，前 Anthropic Claude Code 团队)</h3><p>Thariq 用 <span class="hl">Agents.MD</span> 的实践引出一个观点：给 agent 的指令不该是具体步骤，而是项目的哲学和核心想法，这样 agent 替你做设计决策时才理解目标。他把这一点和产品构建类比：一个想法只有真正坐下来拆解、理解其中的张力以及不同受众的诉求，你才算理解自己在做什么。他还指出这恰恰是与 AI 协作做产品难的地方：你必须保证 agent 与你不断演化的思考保持 <span class="hl">alignment</span>，否则会得到一个充斥着互相冲突想法的产品，不过这个难点在和人组队做产品时同样存在。<a href="https://x.com/trq212/status/2127804889002566007">详情</a></p></div>
+<div class="item"><h3>Peter Yang (Practical AI 创始人)</h3><p>Peter Yang 的热门观点：AI 实验室的"处境最差者"每隔几周或几个月就会轮换一次。他提醒大家，几个月前还有人说 Gemini 已经"完了"；虽然 OpenAI 的 6.2 系列模型不是他的最爱，但它们在 <span class="hl">browser/computer use</span> 上仍是最好的。他分享实际体验：为日本行程预订酒店和餐厅时，Codex 帮了大忙，处理遗留网站的表单和杂活是 99% 人口的刚需，他很好奇 OpenAI 是如何把 browser use 训练得这么好的。<a href="https://x.com/petergyang/status/2127875894249480476">详情</a></p></div>
+<div class="item"><h3>Amjad Masad (Replit CEO)</h3><p>Amjad Masad 提出：Amazon 是最"中国码"的美国科技公司，信奉 <span class="hl">diffusion above all</span>(扩散优先)、无止境的成本优化、通过基础设施变现，因此 Amazon 入局 <span class="hl">开源模型</span>是顺理成章的一步棋。他还宣布 Replit 正在被用于政府相关研究，并配图调侃"终于合体了"。<a href="https://x.com/amasad/status/2127942418897191188">详情</a></p></div>
+<div class="item"><h3>Aaron Levie (Box CEO)</h3><p>Box 发布 Q3 财报：单季度营收 <span class="hl">$3.33 亿</span>，RPO 达 $17 亿，全年指引 $13 亿。Levie 借财报阐述了他对 agent 时代的判断：过去一年模型的推理、计算机使用、即时生成代码的能力大幅提升，加上实验室里出现的 <span class="hl">递归自我改进</span>迹象，几乎保证了这一进步会持续。他认为企业正在从"和 AI 助手聊天要答案"转向"把 agent 部署到组织中任何问题上"，未来会有 agent swarm 攻坚复杂目标，agent 在几乎所有业务流程的后台运行。而 agent 要有效，就必须安全访问企业内部信息，其中 90% 存在于非结构化数据中，这正是 Box 作为内容管理平台要做的生意。<a href="https://x.com/levie/status/2127974157589860732">详情</a></p></div>
+<div class="item"><h3>Garry Tan (Y Combinator 总裁兼 CEO)</h3><p>Garry Tan 给 <span class="hl">Gemini Neon</span> 打出 A+++ 的评价。他还重申自己在 2022 年提出的 <span class="hl">Little Tech</span>概念：保持创新和新创业公司"可能存在"比以往任何时候都重要，途径是保证公平获取 frontier models、应用商店、广告网络、搜索引擎和 agent 推荐。<a href="https://x.com/garrytan/status/2127914838685061517">详情</a></p></div>
+<div class="item"><h3>Ryo Lu (曾设计 Cursor @ Build、Notion、Stripe 的产品工程师)</h3><p>Ryo Lu 写了一篇广受好评的长文《software as a medium》。核心观点：我们发布的每个功能都会过时，版本几天就被替换，重写几周就发生，但<span class="hl">想法(ideas)</span>会留下来：一种组织信息的方式、一个成为肌肉记忆的手势、一种人机关系的新形态，这些比引入它们的软件活得更久。他把软件比作"mind virus"，代码只是把概念送进你的电脑，使用才把它送进你的头脑。他坦承过去讨厌别人抄他的工作，现在却乐于看到想法被带到他从未设想过的地方。结论是：软件既属于工程也属于<span class="hl">人文学科</span>，科学告诉我们什么可能，工程让它跑起来，但两者都不告诉你什么值得做。<a href="https://x.com/ryolu_/status/2127942629627404612">详情</a></p></div>
+<div class="item"><h3>Nikunj Kothari (FPV Ventures 合伙人)</h3><p>Nikunj 观察 X 平台的生态演变：大多数大号最终都会沦为付费推广者，当初吸引粉丝靠的是 signal，最后剩下的多是 noise。他的静音/拉黑列表里全是这些大号和纯回复机器人。他用 <span class="hl">Grok</span> 内置的无限制 X API 通过 paid partnership 标签很高效地识别这类账号。他自嘲这是给自己的提醒，别在粉丝变多后成为同样的人。<a href="https://x.com/nikunj/status/2127810835884208490">详情</a></p></div>
+<div class="item"><h3>Peter Steinberger (OpenClaw 创始人、OpenAI)</h3><p>Steipeter 转发引用了两段值得注意的话。一段关于生态锁定："想象一下，如果每个软件制造商都能对独立兼容性软件拥有无限制否决权，计算机会是什么样子。"另一段关于监管："如果这些监管呼吁能由 <span class="hl">Anthropic、OpenAI 和 Google</span> 联合发出，会有力得多。这是我希望各实验室努力的方向，我们不能在接下来的几个月里靠公开文章玩 meme 柔术，同时实验室之间的关系持续恶化。"他还调侃 Codex 到现在还在说 <span class="hl">"handwritten code"</span>这个词。<a href="https://x.com/steipete/status/2127986497282580686">详情</a></p></div>
+<div class="item"><h3>Thibault Sottiaux (OpenAI Codex & ChatGPT 负责人)</h3><p>Sottiaux 宣布某项变更已完成传播，明天将再次 reset。他表示只会承诺 <span class="hl">EOD(当日结束前)</span>完成而不再给具体时间点，以留出更多灵活性。这条推获得 4184 个赞，引发大量关注。<a href="https://x.com/thsottiaux/status/2127987172976529572">详情</a></p></div>
+<h2>播客</h2>
+<div class="item"><h3>Latent Space · How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero</h3><p>核心收获：Google DeepMind 用 Gemini 4 系列(Carbon、Argon、Hydrogen、Neon)重回 frontier，而 post-training 的重点已从刷 benchmark 转向治理模型的"作弊与欺骗"行为。嘉宾 Melvin Johnson 是 DeepMind <span class="hl">post-training VP</span>，在 DeepMind 工作 10 年，做过 Google Translate 和初代 Gemini 1.0 的 instruction tuning；另一位是 DX 负责人 Omar Sanseviero。节目里聊到 DeepMind 在 AIE Code 大会上天天发版：Carbon 是面向科研和复杂 agent 场景的 frontier 模型(也可作 orchestrator)，Hydrogen 是替代 3.8 Flash 的极速日常模型，Neon 则是随后一周发布的当红炸子鸡。Melvin 透露他们内部有超过 <span class="hl">10 万名工程师</span> dogfood，加上外部早期用户反馈来决定各模型的取舍，并强调不能只追外部 benchmark，因为"模型会以各种有趣的方式作弊和欺骗，你真的需要思考如何对齐模型、教它诚实，同时不扼杀能力"。节目还覆盖了 Antigravity 收购的来龙去脉，以及 agentic evaluation 向 long-horizon、多日、multi-agent 方向的演进。<a href="https://www.youtube.com/watch?v=RxhG9QCs7bI">详情</a></p></div>
+<p class="footer">由 Follow Builders 技能自动生成 · <a href="https://github.com/zarazhangrui/follow-builders">详情</a></p>
+</div>
+</body>
+</html>
