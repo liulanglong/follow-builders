@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Builders Digest</title>
+<style>
+  body { margin:0; padding:0; background:#f4f4f5; color:#1f2328;
+         font-family:-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+         line-height:1.7; }
+  .wrap { max-width:560px; margin:0 auto; padding:24px 20px 40px; background:#ffffff; }
+  h1 { font-size:22px; line-height:1.3; margin:0 0 20px; padding-bottom:12px;
+       border-bottom:2px solid #111827; }
+  h2 { font-size:13px; letter-spacing:1.5px; color:#6b7280; text-transform:uppercase;
+       margin:28px 0 12px; }
+  .item { margin:0 0 22px; padding:0 0 22px; border-bottom:1px solid #eee; }
+  h3 { font-size:16px; margin:0 0 8px; color:#111827; }
+  p { margin:0 0 10px; font-size:15px; }
+  .link { margin:6px 0 0; }
+  a { color:#2563eb; text-decoration:none; }
+  a:hover { text-decoration:underline; }
+  .footer { margin-top:28px; font-size:13px; color:#9ca3af; }
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>AI Builders 日报 · 2026-12-06</h1>
+<h2>X / 推特</h2>
+<div class="item"><h3>Josh Woodward (Google Labs / Gemini App 产品负责人)</h3><p>Google 用 AI 辅助重写的方式还清了 Gemini iOS app 积累多年的架构债。他表示，Gemini 的 iOS 聊天 view controller 之前膨胀到了 <span class="hl">64k 行</span>代码，充满架构债和小毛病，一位工程师借助 Gemini 4 模型把它重写成 <span class="hl">6k 行</span>，代码量减少 90%，消息加载更快、动画更流畅、布局精度更高，各项指标全面上升。他透露 app 内还有多个类似的重写正在进行中，并喊话开发者赶紧用上 Gemini 4 模型来武装自己。<a href="https://x.com/joshwoodward/status/2129386299610267982">详情</a></p></div>
+<div class="item"><h3>Amjad Masad (Replit CEO)</h3><p>Amjad 认为 Nuance Labs 的新一代 AI 头像刚刚勉强跨过<span class="hl">恐怖谷</span>，而逼真到这个程度的数字人正在解锁一种新层次的「AI 精神错乱」(AI psychosis)——用户可能把高度拟真的 avatar 当成真人产生情感依赖。这条观察延续了 Replit 一贯关注 AI 对社会心理影响的视角，值得做 avatar/陪伴类产品的团队警惕。<a href="https://x.com/amasad/status/2129380162903130561">详情</a></p></div>
+<div class="item"><h3>Guillermo Rauch (Vercel CEO)</h3><p>两条都值得关注。第一条：X 官方的 <span class="hl">MCP server</span> 非常好用，它让任何 agent 都能实时获取 X 上正在发生的事作为 grounding 上下文，等于给所有 agent 接上了全球实时信息流。第二条更有干货：Vercel 的发布验证体系已经覆盖 <span class="hl">20,000 个核心测试</span>(每次发布总计约 30,000 项验证)。他的判断是这是一笔复利投资——验证闭环越强，agent 落地 PR 越快，产品质量就越高，本质上是把「agent 时代的工程基础设施」提前铺好。<a href="https://x.com/rauchg/status/2129406860239520128">详情</a></p></div>
+<div class="item"><h3>Garry Tan (Y Combinator 总裁兼 CEO)</h3><p>转发并评论称某个新出现的能力迹象「可以视为真正 <span class="hl">ASI</span> 的金丝雀信号」，用「矿井金丝雀」的比喻暗示某些前沿模型表现已经触及他判断 ASI 的早期指标。同日另一条则回归教育话题：呼吁加州大学系统恢复 <span class="hl">SAT</span> 考试，重新把学术卓越和才能选拔置于所谓「便捷的美德表演」之上。两条一软一硬，反映了他近期对 AI 前沿进展与制度竞争力双线关注的风格。<a href="https://x.com/garrytan/status/2129401771231785389">详情</a></p></div>
+<div class="item"><h3>Sam Altman (OpenAI CEO)</h3><p>公开感谢 Anthropic 做的一件事(推文内含媒体，具体为对方发布的友好举动)，获得超过 1.1 万点赞，被视为两大前沿实验室关系缓和的信号。另外两条偏轻松：一条引用「一个有趣的现象」，另一条则以「<span class="hl">The little dot that could</span>」调侃了某个小而顽强的产品(疑似自嘲 OpenAI 的某个 dot 图标或 agent 尝试)。整体看他当天情绪偏向欣赏同行的善意。<a href="https://x.com/sama/status/2129286759980941733">详情</a></p></div>
+<div class="item"><h3>Peter Steinberger (OpenClaw / OpenAI，知名 iOS 开发者)</h3><p>用亲身经历给 Sutton 的「<span class="hl">bitter lesson</span>」添了新证据：最新一代模型已经不再需要他精心维护的 CLI 工具，直接就能自己打开 sqlite 数据库完成任务，通用能力又一次吞掉了专用工具的价值。这条推文拿到近 1600 赞。另一条则展示了他用 <span class="hl">iMessage 定位分享 + OpenClaw</span> 拼出的生活自动化：他的「dot」(随身 agent)现在每次检测到他到健身房就自动当 DJ 放歌。<a href="https://x.com/steipete/status/2129344796506657146">详情</a></p></div>
+<div class="item"><h3>Matt Turck (FirstMark Capital VC)</h3><p>分享了一篇由 Nathan Lambert 撰写的分析文章，标题为「American AI, Chinese Roots? Who is distilling whom」，讨论当前 AI 圈热议的<span class="hl">模型蒸馏</span>方向之争：究竟是美国的模型在被中国团队蒸馏，还是反向操作。Lambert 的观点被引为理解中美模型互相借鉴(以及背后训练数据来源)的重要参考。Matt 另一条推文调侃法国的导弹能力，与 AI 主题无关。<a href="https://x.com/mattturck/status/2129334177736904812">详情</a></p></div>
+<div class="item"><h3>Peter Yang (Practical AI 创始人)</h3><p>围绕旧金山湾区一起备受关注的暴力案件连续发声：希望袭击者「在监狱里烂掉」，并介绍了他认为美国短期内应采取的常识性措施——对<span class="hl">暴力犯罪累犯</span>(含未成年)加重后果、出狱后持续监管，并在高犯罪区域加装摄像头，他对比了自己在中国城市夜间携家人出行反而更有安全感的体验。他同时呼吁为受害者 Jacky 的家人捐款，后者生前每天工作 11 小时养活 11 岁儿子和 75 岁母亲。内容与 AI 无关，但反映湾区 builder 群体近期对治安议题的关注。<a href="https://x.com/petergyang/status/2129282978430001171">详情</a></p></div>
+<h2>播客</h2>
+<div class="item"><h3>AI & I by Every · Is the SaaSpocalypse Real? With Basecamp CEO Jason Fried</h3><p>The Takeaway: 当 agent 可以一夜之间 one-shot 出一个简易版 Basecamp 时，产品公司的护城河不再是「能不能做出来」，而是<span class="hl">无情的编辑</span>能力。Basecamp/37signals 拥有超过 <span class="hl">84 million 账户</span>，是定义一代人工作方式的产品，但它诞生于「工程很难」的时代，如今 agent 能力让这个前提失效。Jason Fried 一年前还只拿 AI 查文档、不写代码(他的搭档 DHH 当年甚至说过「每次用 AI，都能感觉到 competence 从指缝里漏走」)，一年后态度彻底翻转：Opus 5.5 级别的模型好到让 AI 成为工具箱里可能取代其他工具的新工具。他给出一个精彩的类比：因为 AI 什么都能生成，产品很容易变成「郊區蔓延」(suburban sprawl)——功能一堆但彼此不搭、没有生命感；好产品应该像一座鲜活的城区，多样而浑然一体。37signals 正在实时改造自家的 <span class="hl">ShapeUp</span> 方法论，转向 demo 文化(有想法就做出来大家上手试)，同时靠严格取舍保持产品连贯。他甚至几周内重写了 HEY 邮件应用整个后端，这是以前「太难所以不会做」的事。主持人 Dan Shipper 把 Jason 团队比作当代的 Jane Jacobs，用 AI 的工具阻止「AI 版 Robert Moses」把互联网变得平庸——一个绝妙的收尾意象。<a href="https://www.youtube.com/watch?v=8EVMh017XPk">详情</a></p></div>
+<p class="footer">由 Follow Builders 技能自动生成 · <a href="https://github.com/zarazhangrui/follow-builders">详情</a></p>
+</div>
+</body>
+</html>
