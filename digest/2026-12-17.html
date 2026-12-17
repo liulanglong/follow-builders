@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Builders Digest</title>
+<style>
+  body { margin:0; padding:0; background:#f4f4f5; color:#1f2328;
+         font-family:-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+         line-height:1.7; }
+  .wrap { max-width:560px; margin:0 auto; padding:24px 20px 40px; background:#ffffff; }
+  h1 { font-size:22px; line-height:1.3; margin:0 0 20px; padding-bottom:12px;
+       border-bottom:2px solid #111827; }
+  h2 { font-size:13px; letter-spacing:1.5px; color:#6b7280; text-transform:uppercase;
+       margin:28px 0 12px; }
+  .item { margin:0 0 22px; padding:0 0 22px; border-bottom:1px solid #eee; }
+  h3 { font-size:16px; margin:0 0 8px; color:#111827; }
+  p { margin:0 0 10px; font-size:15px; }
+  .link { margin:6px 0 0; }
+  a { color:#2563eb; text-decoration:none; }
+  a:hover { text-decoration:underline; }
+  .footer { margin-top:28px; font-size:13px; color:#9ca3af; }
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>AI Builders 日报 · 2026-12-16</h1>
+<h2>X / 推特</h2>
+<div class="item"><h3>Josh Woodward (Google Labs / Gemini 副总裁)</h3><p>Google 音乐生成迎来“协同制作”时代，同时推出一个激进的低成本决策模型。他宣布 <span class="hl">Lyria 4</span> 正式上线，定位为“音乐版的 Nano Banana”：过去一段糟糕的 bridge 意味着整首歌重来，现在可以对话式地替换 stems、改流派、重写歌词、把 28 种语言的演唱翻译，甚至把你哼的旋律转成乐器，输出 <span class="hl">48kHz 录音室级音质</span>、最长 5 分钟，可在 Google Flow Music 或 Gemini API 中体验。同日他还发布了 <span class="hl">Gemini Decision 2</span>：一个能在 256K 多模态上下文里一次完成文本/音频/PDF 判定的决策模型，Artificial Analysis Decision Index 排名第一，中位延迟 143ms，输入 $0.10、输出免费，API 名称为 gemini-decision-2。此外他连夜修了两个 bug，正在加速全量推。<a href="https://x.com/joshwoodward/status/2132899782121365980">详情</a></p></div>
+<div class="item"><h3>Box CEO Aaron Levie</h3><p>Levie 的核心判断：当下的 AI agent 仍在使用为人类设计的工具，真正的巨变要等到“agent 是唯一用户”的工具出现。他指出 agent 现在已经极其高产，但瓶颈在于工具沿袭了人类只能串行工作的低效；当 agent 蜂群以比人快 <span class="hl">100 倍</span>（或并行）的速度使用工具时，一切都要重造。他已经看到 search、finance、infra、coding、3D 建模等领域出现苗头，接下来会是 cyber、制造、生命科学、电商等。他的结论很有冲击力：“agent 会逐渐偏好为它们打造的工具，这些工具会越来越好，直到<span class="hl">推翻</span>历史遗留工具。互联网和软件最终将主要为 agent 的生产力而构建。”<a href="https://x.com/levie/status/2133084083085312409">详情</a></p></div>
+<div class="item"><h3>Replit CEO Amjad Masad</h3><p>Replit 的自我举重已经到了“激进”的程度：几乎所有 Replit 的内部工作都在 Replit 上完成。更硬核的是数据：他们让 <span class="hl">Replit Missions</span> 优化自家计费基础设施，结果是大型客户的账单处理快了 <span class="hl">9 倍</span>、数据库写入减少 <span class="hl">77%</span>，并且用 Lean 形式化证明了计费数学的正确性。此外他抛出一个哲学拷问：如果宇宙最终会充满天文数字级的数字心智，为什么我们恰好活在即将创造第一个数字心智的时刻？（此问暗指 Adam Ford / simulation 类的末日论证。）<a href="https://x.com/amasad/status/2132894608556486732">详情</a></p></div>
+<div class="item"><h3>Thibault Sottiaux (OpenAI, Codex & ChatGPT)</h3><p>OpenAI 工程负责人展示了 <span class="hl">Skydive + GPT-6.3 Astra</span> 在 persistent mode 下的运行效果，这条 demo 获得了 8300+ 赞，是当日互动最高的技术推文。persistent mode 意味着 agent 会话可以跨任务长期保持上下文而不必重启，配合 Skydive 的多 agent 编排能力，代表了 OpenAI 在长时任务 agent 方向的最新演示。<a href="https://x.com/thsottiaux/status/2132943121143239029">详情</a></p></div>
+<div class="item"><h3>Claude 官方账号 (Anthropic)</h3><p>三条产品动态。一是 Max 用户现在可以在支持地区<span class="hl">认领 Claude 用户名和个人主页</span>，用于分享 artifacts、围观别人在做什么。二是 <span class="hl">Claude Science</span> 并入 Claude 主产品，科研人员可以和其他项目、工具一起跑自己的工作，保留自有集群上跑任务、迭代分析、可复现结果等核心功能；独立 app 对 Pro/Max/Ultra/Team 明天停止访问（Enterprise 延至 1 月 8 日），项目和聊天记录可随时迁移。三是 <span class="hl">Salesforce in Claude 正式 GA</span>，新增 Marketing、Revenue Cloud 和 B2B Commerce 技能，覆盖 Team 和 Enterprise 套餐。<a href="https://x.com/claudeai/status/2132962348159676551">详情</a></p></div>
+<div class="item"><h3>Peter Yang (AI 教程作者)</h3><p>基于他做 Roblox 数据分析和工具 3 年的经验，给 vibe coding 游戏的人泼了盆冷水：先别优化画面，先回答两个问题。一是 <span class="hl">核心循环</span>（core loop）：比如 RPG 的“探索 → 战斗 → 升级”，没有好玩的核心循环就没有游戏。二是 <span class="hl">成长感</span>（progression）：经验值、金币、技能树、等级，缺了这个，画面再好也无聊透顶。他直言 X 上 99% 的 AI 游戏 slop 两样都没有，只为画面和转发互动而优化，正确做法是先做原型拿给玩家要反馈。<a href="https://x.com/petergyang/status/2132996647269605812">详情</a></p></div>
+<div class="item"><h3>Thariq (OpenAI，前 Anthropic Claude Code)</h3><p>一条观察引爆了讨论：Twitch 当前<span class="hl">排名第一和第二的直播</span>都是 vibe coding，这条推获得了 3700+ 赞。直播平台上最火的内容从游戏变成了看人（或 agent）写代码，侧面印证了 AI 编程已经从工具变成了大众娱乐景观。<a href="https://x.com/trq212/status/2133000468104413515">详情</a></p></div>
+<div class="item"><h3>Matt Turck (FirstMark VC，MAD Podcast 主理人)</h3><p>一条毒舌定义获得 500+ 赞：“<span class="hl">企业级销售</span>（名词）：一个名词短语，指说服大公司 Anthropic 开箱即用做不了你在卖的那个东西的过程。” 这句玩笑精准戳中了当下企业 AI 工具创业的核心困境：模型能力越强，“模型不能做”的卖点就越难成立，创业公司的护城河窗口越来越窄。<a href="https://x.com/mattturck/status/2132889776088817790">详情</a></p></div>
+<div class="item"><h3>Swyx (Latent Space 主播，smol.ai)</h3><p>Swyx 预告将在播客中覆盖 <span class="hl">TerminalBench、Harbor 到 Manifest</span> 的演进故事：这条从开源 agent 评测框架到独立公司的路径，正是 evals 基础设施成为独立赛道的标志性案例。<a href="https://x.com/swyx/status/2132969891343090109">详情</a></p></div>
+<div class="item"><h3>Dan Shipper (Every CEO)</h3><p>Shipper 上了 Greg Isenberg 的播客聊 <span class="hl">Skydive</span>，延续他近期对 agent 编排/浏览器侧 AI 工作流的高频输出；另外他为团队发布的一篇文章的阅读体验感到自豪，称其为 Every 有史以来最美的排版之一。<a href="https://x.com/danshipper/status/2133008825062162606">详情</a></p></div>
+<p class="footer">由 Follow Builders 技能自动生成 · <a href="https://github.com/zarazhangrui/follow-builders">详情</a></p>
+</div>
+</body>
+</html>
