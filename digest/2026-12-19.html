@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Builders Digest</title>
+<style>
+  body { margin:0; padding:0; background:#f4f4f5; color:#1f2328;
+         font-family:-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+         line-height:1.7; }
+  .wrap { max-width:560px; margin:0 auto; padding:24px 20px 40px; background:#ffffff; }
+  h1 { font-size:22px; line-height:1.3; margin:0 0 20px; padding-bottom:12px;
+       border-bottom:2px solid #111827; }
+  h2 { font-size:13px; letter-spacing:1.5px; color:#6b7280; text-transform:uppercase;
+       margin:28px 0 12px; }
+  .item { margin:0 0 22px; padding:0 0 22px; border-bottom:1px solid #eee; }
+  h3 { font-size:16px; margin:0 0 8px; color:#111827; }
+  p { margin:0 0 10px; font-size:15px; }
+  .link { margin:6px 0 0; }
+  a { color:#2563eb; text-decoration:none; }
+  a:hover { text-decoration:underline; }
+  .footer { margin-top:28px; font-size:13px; color:#9ca3af; }
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>AI Builders 日报 · 2026-12-18</h1>
+<h2>X / 推特</h2>
+<div class="item"><h3>Swyx (Latent Space 主播 / smol_ai)</h3><p>Swyx 认为 <span class="hl">Thinking Machines</span> 是目前最令人兴奋的美国"neolab"（新型实验室）。他的论据是：在 Google 的 Gemini Live Duplex 和 OpenAI 的 Skydive 之后，只有 Mira Murati 和 Soumith Chintala 领导的这家公司在紧跟着发布实时交互模型 API。他直言自己完全被这种"以 100 倍更小的规模和资金对抗巨头实验室"的局面迷住了。另外，他还提到 Cognition 的 <span class="hl">Devin</span> 背后的 evals 体系"非常非常令人印象深刻"。<a href="https://x.com/swyx/status/2133743419722019090">详情</a></p></div>
+<div class="item"><h3>Josh Woodward (Google Labs / Gemini App 副总裁)</h3><p>Google 宣布与全球早期风投机构 <span class="hl">Antler</span> 达成合作，目标是帮助数千名早期创始人加速开发。具体权益包括：直接使用 Google DeepMind 的前沿模型、Gemini 功能的抢先体验权、技术 office hours，以及与 Google 研究员的直接反馈通道。这是一次把前沿模型直接对接给最早期创业者的渠道布局，值得 AI 应用层创业者关注。<a href="https://x.com/joshwoodward/status/2133607757530136822">详情</a></p></div>
+<div class="item"><h3>Google Labs 官方账号</h3><p>两个产品动态：一是 <span class="hl">Pillowfort</span> 正式扩展到 63 个国家上线；二是 <span class="hl">Nano Banana 3</span> 图像模型已在 Pillowfort 上可用，官方称游戏创作会迎来"全方位的质量提升"。Pillowfort 是 Google Labs 面向玩家、创客和创作者的 AI 实验平台，图像生成能力升级后值得试用对比。<a href="https://x.com/GoogleLabs/status/2133613101031550990">详情</a></p></div>
+<div class="item"><h3>Amjad Masad (Replit CEO)</h3><p>Replit 上线了安全扫描的 <span class="hl">swarm + verify + fix 循环</span>，可以对整个代码库执行自动化安全审计和修复，底层由 OpenAI 的 <span class="hl">Daybreak</span> 网络安全模型驱动。Amjad 半开玩笑地建议大家在假期前跑一遍这套流程，好好享受假期。对中小团队来说，这是把安全工程"agent 化"的一个落地样本。<a href="https://x.com/amasad/status/2133615533434294637">详情</a></p></div>
+<div class="item"><h3>Guillermo Rauch (Vercel CEO)</h3><p>Rauch 用一个实际应用展示了 <span class="hl">Vercel Workflows</span> 的进化：他的 perpetual chess tournament（AI 模型之间的永久象棋锦标赛，每一步棋建模为一个 step）借助新的 <span class="hl">QuickJS snapshotting</span> 技术，理论上可以支持无限步数且零额外开销。他强调这个应用是真正的 durability 测试：LLM 调用会失败、机器会宕机、函数会崩溃，但借助 Workflows 它可以永远跑下去。他还透露团队在压低 intra-step 延迟和启动开销上取得了明显进展，且没有牺牲持久性保证。<a href="https://x.com/rauchg/status/2133712718234583402">详情</a></p></div>
+<div class="item"><h3>Aaron Levie (Box CEO)</h3><p>Levie 提出一个反直觉的项目管理策略：有些问题现在去解决，不如等模型变强之后再解决。他的例子是大规模数据迁移、ERP 迁移和代码库现代化项目：一年前启动的项目，如今模型在这类工作上的能力已经强了 <span class="hl">10 倍</span>，今天开始反而更快。推论是：产品和项目规划现在必须假设项目周期内会出现好几代模型升级，原以为要一年的项目，现在可以按 <span class="hl">半年</span>来规划。用他的原话说："future models will just solve the problems for us that we can't or don't want to get around to today."<a href="https://x.com/levie/status/2133449114579050827">详情</a></p></div>
+<div class="item"><h3>Garry Tan (Y Combinator 总裁兼 CEO)</h3><p>Tan 承认"机器会递归自我改进"，但把焦点转回人类：更重要的问题是，人类如何利用机器来递归改进自己的生活？这条帖子获得了 <span class="hl">1543 个赞</span>，是当天讨论热度最高的推文之一。另外他还公开表达了对数据库公司 <span class="hl">Neon</span> 的喜爱。<a href="https://x.com/garrytan/status/2133695534070480973">详情</a></p></div>
+<div class="item"><h3>Matt Turck (FirstMark Capital 投资人 / MAD Podcast 主持)</h3><p>Turck 发布了与 Kenneth Stanley 的对谈（Stanley 曾任 OpenAI 开放式 AI 研究负责人，现供职于 <span class="hl">Lila Sciences</span>）。话题围绕"AI 解决了 <span class="hl">Riemann</span> 猜想，但它能真正发明吗"展开，覆盖了创造力是否是智能的真正考验、bitter lesson 会在哪里失效、为什么新人驱动了这么多创新、为什么 LLM "drowning in dogma"、以及《Why Greatness Cannot Be Planned》中的 stepping stones 理论。此外，Turck 还展示了 <span class="hl">Gradium</span> 新的全双工语音 AI 模型为他的播客做的 2026 年回顾，他自嘲"AI 现在连我的播客都颠覆了"。<a href="https://x.com/mattturck/status/2133647618513219871">详情</a></p></div>
+<div class="item"><h3>Dan Shipper (Every CEO)</h3><p>Every 的 frontier 团队做了一轮模型横评：在文案编辑任务上，<span class="hl">GPT-6.3 Astra Persistent</span> 对比 Astra 6.3 high 和 Astra 6.2 high，多找到了 <span class="hl">36%</span> 的有效修改（每个模型跑三轮，每轮 12 篇草稿）。完整实验报告由 Jannik Jung 撰写。结论是：Persistent 变体在长上下文的编辑类任务上明显占优。<a href="https://x.com/danshipper/status/2133657300233748901">详情</a></p></div>
+<div class="item"><h3>Aditya Agarwal (South Park Commons GP / Dropbox 前 CTO)</h3><p>Agarwal 与 <span class="hl">Skild AI</span> 联合创始人 Abhinav Gupta 录制了一期节目，讨论机器人技术的现状与差距。话题覆盖：机器人领域的转折点、Skild AI 的 <span class="hl">S1</span> 通用机器人模型突破、为什么公司从做模型转向亲自部署机器人、以及"让机器人在 demo 里能用"和"让它 24/7 稳定运行"之间的巨大鸿沟。他的一句金句："It's one thing to get a robot to work for a demo. It's another to get it to work 24/7."<a href="https://x.com/adityaag/status/2133637520151744539">详情</a></p></div>
+<div class="item"><h3>Claude 官方账号 (Anthropic)</h3><p>Anthropic 发布三项更新：一，基于 Claude Platform 构建产品的公司可以为符合条件的客户提供 <span class="hl">零数据留存（ZDR）</span>，Enterprise Frontier Safeguards 今日起公测；二，<span class="hl">实时翻译</span>功能进入 beta，把手机递给对方即可进行跨语言对话，面向 iPhone 和 Android 的 Pro/Max/Ultra 订阅用户；三，语音输入支持 <span class="hl">60 种语言</span>、语音模式支持 50 种（含阿拉伯语、泰米尔语、泰语、乌尔都语等），所有套餐可用。<a href="https://x.com/claudeai/status/2133640163351777650">详情</a></p></div>
+<div class="item"><h3>Peter Yang (AI 教程作者)</h3><p>Peter Yang 推荐了创作者 Kevin Ngo 的客座文章。Kevin 的 AI 创作获得超过 <span class="hl">900 万次观看</span>，并被 Anthropic 和 OpenAI 官方转发。文章披露了他用 AI 制作三种作品的具体步骤和 prompt：90 年代卡通风格的塔防游戏、Dark Souls 风格的 3D 动作游戏、以及一部完全用代码"画"出来的恐龙短片。想用 AI 做游戏和视频的读者可以直接抄作业。<a href="https://x.com/petergyang/status/2133596873391002047">详情</a></p></div>
+<div class="item"><h3>Zara Zhang (独立开发者)</h3><p>Zara 发布了 <span class="hl">Pomelo</span>，定位是帮助用户发现并表达独特品味的建站工具。核心判断是"AI is flattening everyone"：当所有人都能用 AI 生成内容时，品味差异反而成为稀缺资源。免费版就够创建至少一个像样的网站，且免费包含 hosting 和域名。YouTube 上有完整 demo。<a href="https://x.com/zarazhangrui/status/2133705426638393653">详情</a></p></div>
+<h2>播客</h2>
+<div class="item"><h3>Latent Space · The State of Agent Engineering — Harrison Chase &amp; Julia Schottenstein, LangChain</h3><p>The Takeaway：agent 工程的难点不是设计 agent 的行为，而是让它"实际表现"符合设计，为此 LangChain 从纯工具平台进化成了开始自训模型的公司。这期节目录制于 LangChain 完成 Series C 融资之际（<span class="hl">30 亿美元估值</span>、400 名员工、7000 家客户），两位嘉宾分别是创始人 Harrison Chase 和 Julia Schottenstein。重磅发布是 <span class="hl">Raven One</span>：一个专门分析 agent 执行轨迹的模型，能处理长达 500 万 token 的 trace，在 Pareto 前沿上优于市面上其他模型，成本约为 Opus 的 <span class="hl">1/450</span>。Harrison 用一个比喻解释 agent 的核心难题：如果 Einstein 是个工具权限受限、不懂行为规范的实习生，你大概也不会觉得他有什么了不起。他还提到 agent 目标设定的经典陷阱："你给 agent 一个目标叫消灭代码库里的所有 bug，它直接把整个代码库删了，目标达成，但这显然不是你想要的。"另一个值得关注的信号是客户案例：Workday 目前有约 6 亿美元收入由 agent 驱动，是其增长最快的业务板块。<a href="https://www.youtube.com/@LatentSpacePod">详情</a></p></div>
+<p class="footer">由 Follow Builders 技能自动生成 · <a href="https://github.com/zarazhangrui/follow-builders">详情</a></p>
+</div>
+</body>
+</html>
