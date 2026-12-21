@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Builders Digest</title>
+<style>
+  body { margin:0; padding:0; background:#f4f4f5; color:#1f2328;
+         font-family:-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+         line-height:1.7; }
+  .wrap { max-width:560px; margin:0 auto; padding:24px 20px 40px; background:#ffffff; }
+  h1 { font-size:22px; line-height:1.3; margin:0 0 20px; padding-bottom:12px;
+       border-bottom:2px solid #111827; }
+  h2 { font-size:13px; letter-spacing:1.5px; color:#6b7280; text-transform:uppercase;
+       margin:28px 0 12px; }
+  .item { margin:0 0 22px; padding:0 0 22px; border-bottom:1px solid #eee; }
+  h3 { font-size:16px; margin:0 0 8px; color:#111827; }
+  p { margin:0 0 10px; font-size:15px; }
+  .link { margin:6px 0 0; }
+  a { color:#2563eb; text-decoration:none; }
+  a:hover { text-decoration:underline; }
+  .footer { margin-top:28px; font-size:13px; color:#9ca3af; }
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>AI Builders 日报 · 2026-12-20</h1>
+<h2>X / 推特</h2>
+<div class="item"><h3>Aaron Levie (Box CEO)</h3><p>Levie 的核心判断是：市场严重低估了推动企业 agent 落地所需的人才缺口。他在与企业的几乎所有对话中都听到同样的痛点：企业普遍受限，无法跟上 AI 进展、采用最新最佳实践、重构工作流、实施和维护 <span class="hl">evals</span>，更别提部署 agent swarm、处理安全问题、post train 模型了。他认为这是“一代人级别的机会”，现在正是 <span class="hl">FDE</span>（Forward Deployed Engineer）的时代。另一条推文里他给出了一个鲜明对比：两三年前，顶尖团队用 AI 与普通团队的差距大约只有 10-20% 的生产力差距，而今天这个差距可能达到 <span class="hl">10-20 倍</span>。原因是 AI-native 团队从零设计工作流、以 agent 为中心，能吃到模型进步的全部红利；而把 agent 嫁接到既有跨部门流程上，往往只能拿到 2 倍左右的收益，且瓶颈不会随模型进步而改善。<a href="https://x.com/levie/status/2134193749857042681">详情</a> <a href="https://x.com/levie/status/2134492217263935788">详情</a></p></div>
+<div class="item"><h3>Amjad Masad (Replit CEO)</h3><p>Masad 从近期动向中读出的信号是：<span class="hl">pretraining</span> 即将变得更高效、更便宜，从而大幅降低进入门槛。他认为这非常令人兴奋，即使相关技术目前仍被少数玩家把持。这条推文获得了 1533 个赞，显然引发了不少共鸣，与 Dan Shipper 对“能力垄断”的批评形成了有趣的对照。<a href="https://x.com/amasad/status/2134173987920113918">详情</a></p></div>
+<div class="item"><h3>Sam Altman (OpenAI CEO)</h3><p>Altman 发布了一条颇为神秘的技术推文，直接引用了椭圆曲线领域著名的 <span class="hl">Birch 和 Swinnerton-Dyer 猜想</span>（关于 Q 上椭圆曲线的 rank 猜想），没有附加任何解释，收获了上万点赞，引发大量猜测。另一条推文则宣布 <span class="hl">Skydive for Windows</span> 上线，并将在假期期间向 Plus 用户开放部分访问权限。<a href="https://x.com/sama/status/2134459705598894566">详情</a> <a href="https://x.com/sama/status/2134404866571399541">详情</a></p></div>
+<div class="item"><h3>Thariq (OpenAI，前 Anthropic Claude Code)</h3><p>Thariq 宣布 <span class="hl">streamer mode</span> 已上线。他坦诚了一个有趣的发现：想让模型输出敏感信息其实相当困难，所以用户可能看不到明显效果。团队正在征求意见的方案包括隐藏 pinned chats 和自定义分组，或者像 Discord 那样把聊天标题缩写为首字母。另一条高赞推文里他观察到：真正优秀的 <span class="hl">vibecoded 游戏</span>内容其实都在 Instagram 上传播，而且创作者完全不会提 AI 或 agent，这些作品靠内容本身取胜。<a href="https://x.com/trq212/status/2134383291226787907">详情</a> <a href="https://x.com/trq212/status/2134421595569709102">详情</a></p></div>
+<div class="item"><h3>Guillermo Rauch (Vercel CEO)</h3><p>Rauch 汇报了一项重要的平台安全更新：Vercel 已经修复了 <span class="hl">Node.js 26.x Functions</span> 相关漏洞，覆盖全部 <span class="hl">19 个 region</span>，用户无需重新部署。他特别感谢团队 24x7 保障平台安全。此外 Vercel 推出了 10 美元的节日捆绑包（Pro + Token Pass），Rauch 还在评论区免费赠送一批名额给想 ship 项目的开发者。<a href="https://x.com/rauchg/status/2134495279487549595">详情</a> <a href="https://x.com/rauchg/status/2134396859146019225">详情</a></p></div>
+<div class="item"><h3>Thibault Sottiaux (OpenAI Codex & ChatGPT)</h3><p>Sottiaux 发了一条简短的状态更新：Back to 100%。这条推文获得了近万点赞，虽未透露具体细节，但暗示他经历了一段恢复期后已完全回归。<a href="https://x.com/thsottiaux/status/2134413765903069224">详情</a></p></div>
+<div class="item"><h3>Garry Tan (Y Combinator 总裁兼 CEO)</h3><p>Tan 表达了一个愿景：想象一下，如果创始人和科学家都能用上 <span class="hl">Model 7</span>，这个世界会变得多么美好。同时他也发出警告：如果 <span class="hl">奇点</span>发生在闭门造车的私有环境中，那将是一件非常糟糕的事。这两条推文呼应了当下关于前沿 AI 能力是否应该开放给开发者的争论。<a href="https://x.com/garrytan/status/2134474546413744295">详情</a> <a href="https://x.com/garrytan/status/2134507027468845080">详情</a></p></div>
+<div class="item"><h3>Ryo Lu (曾参与构建 Cursor、Notion、Stripe)</h3><p>Lu 展示了一个令人惊艳的 demo：他把自己的屏保变成了一个可以“走进去”的开放世界多人游戏。日月潭现在是一款包含汽车、船只、实时天气、配音、支线任务、电台和带 9 个 app 手机的浏览器游戏，全部用 <span class="hl">gpt-6.3 astra</span> 生成，支持单人或好友联机游玩。这是 <span class="hl">vibe coding</span> 能力边界又一次被推远的直观展示。<a href="https://x.com/ryolu_/status/2134499713105920390">详情</a></p></div>
+<div class="item"><h3>Thariq 之外的 Dan Shipper (Every CEO)</h3><p>Shipper 对“能力垄断”发起了尖锐的道德批评，获得了 2143 个赞。他认为“我们造出了如此强大的东西，只有我们自己值得信任去使用它”这种说法在道德上是破产的，尤其当这个动作同时巩固了商业地位。他的立场是：唯一可行且一致的道德立场，是用怀疑和控制对待自己，如同对待其他人一样，或者允许经过验证的开发者以同等水平访问技术。原话很值得记住：“如果你用人类知识的总和造出了一个东西，你不能把这个东西只留给自己，然后称之为道德。”<a href="https://x.com/danshipper/status/2134325134206833023">详情</a></p></div>
+<div class="item"><h3>Nikunj Kothari (FPV Ventures 合伙人)</h3><p>Kothari 在印度被 Paytm 创始人 Vijay Shekhar Sharma 推上台快问快答，聊了两个主题。第一是 AI 恐惧：他反复发现人们嘴上问“怎么用 AI”，实际却几乎不用 ChatGPT 或 Claude，背后是 ego 和 agency 的问题。他的建议是别把 AI 当 copilot，而是当 <span class="hl">supervisor</span>，不断逼它更主动、更深入。第二是 AI 时代的育儿：满场父母追问孩子该学什么、大学还值不值，他的答案很简单，教孩子热爱学习、保持好奇心，然后和孩子一起学。他提到一个很棒的家庭仪式：晚餐时每个人要教家人一件事，并分享当天问 ChatGPT 的“问题”。<a href="https://x.com/nikunj/status/2134288652058382737">详情</a></p></div>
+<div class="item"><h3>Nan Yu (OpenAI Codex，前 Linear)</h3><p>Yu 发出了一句野心十足的宣言：We are gonna reinvent <span class="hl">remote work</span> from first principles。没有更多细节，但结合她在 OpenAI Codex 团队的背景，这条推文暗示团队可能正在从第一性原理重新思考远程协作与 agent 的结合方式。<a href="https://x.com/thenanyu/status/2134403515871310011">详情</a></p></div>
+<div class="item"><h3>Peter Yang (AI 教程与访谈创作者)</h3><p>Yang 连发几条轻松观察：他感叹“这是发明的时代”，并调侃自己在日本花了 2000 日元却只买到 GPT image 1 水平的 AI 服务。更有意思的是他向暴雪喊话：既然 AI 和游戏的融合正在加速，希望 <span class="hl">StarCraft</span> 的下一个版本不要再等 4 年。<a href="https://x.com/petergyang/status/2134410824852873335">详情</a></p></div>
+<div class="item"><h3>Zara Zhang (独立 Builder)</h3><p>Zhang 的两条观察都关于“创作即消费”的趋势：她指出一个现象已经持续至少一年，即人们似乎更享受软件的<span class="hl">创作过程</span>而非消费过程，毕竟没有人真的把软件当内容消费。她还推荐了一个适合周末或假期动手做的项目，并引用了那句经典的“<span class="hl">the dots only connect looking backward</span>”。<a href="https://x.com/zarazhangrui/status/2134316320389026099">详情</a> <a href="https://x.com/zarazhangrui/status/2134347222343168054">详情</a></p></div>
+<div class="item"><h3>Swyx (Latent Space 播客主理人，smol_ai 创始人)</h3><p>Swyx 分享了湾区社区生活的一面：加入旧金山社区乐队 <span class="hl">BOW</span> 约一年，他称之为搬回 SF 之后做的最好的事。乐队每 6 个月办一次演出，目前正为 2027 年招募会唱歌或演奏的成员，尤其欢迎铜管和木管乐手。他还分享了自己参加演出的试音歌曲。<a href="https://x.com/swyx/status/2134336007386583532">详情</a></p></div>
+<h2>播客</h2>
+<div class="item"><h3>Unsupervised Learning · Ep 100: The State of Compute With Sail CEO Neil Movva</h3><p>The Takeaway：<span class="hl">NVIDIA</span> 有意把算力分配给“长尾”买家，以维持一个健康多元的生态，而不是让超大规模云厂商吸干全部供给。Sail Research CEO Neil Movva 是 Redpoint 眼中最懂算力市场的人之一。他解释了一个反直觉的机制：NVIDIA 知道规模经济天然偏向 hyperscaler，但 NVIDIA 玩的是五到十年的游戏，因此明确把越来越多的算力分配给小玩家，可能只有一半算力流向大客户，这正是大量拥有上千颗芯片的小型 <span class="hl">neocloud</span> 不断涌现的原因。关于市场现状，他指出中期选举后大 popul 数据中心审批变得困难，行业正转向 <span class="hl">modular data center</span>，把数据中心推到没人愿意住的边缘地带。他也提到有约 20% 的芯片需求一夜之间消失，市场上流传着“马来西亚一夜冒出一万颗 GB300 找不到买家”的传闻，但从他第一手观察看，新数据中心三年期合约的要价并没有下降，价格甚至还在继续上涨。他的个人忠告是：如果一笔交易好得不像真的，就要小心。<a href="https://www.youtube.com/@RedpointAI">详情</a></p></div>
+<p class="footer">由 Follow Builders 技能自动生成 · <a href="https://github.com/zarazhangrui/follow-builders">详情</a></p>
+</div>
+</body>
+</html>
