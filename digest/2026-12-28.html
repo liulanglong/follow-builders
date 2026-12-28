@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Builders Digest</title>
+<style>
+  body { margin:0; padding:0; background:#f4f4f5; color:#1f2328;
+         font-family:-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+         line-height:1.7; }
+  .wrap { max-width:560px; margin:0 auto; padding:24px 20px 40px; background:#ffffff; }
+  h1 { font-size:22px; line-height:1.3; margin:0 0 20px; padding-bottom:12px;
+       border-bottom:2px solid #111827; }
+  h2 { font-size:13px; letter-spacing:1.5px; color:#6b7280; text-transform:uppercase;
+       margin:28px 0 12px; }
+  .item { margin:0 0 22px; padding:0 0 22px; border-bottom:1px solid #eee; }
+  h3 { font-size:16px; margin:0 0 8px; color:#111827; }
+  p { margin:0 0 10px; font-size:15px; }
+  .link { margin:6px 0 0; }
+  a { color:#2563eb; text-decoration:none; }
+  a:hover { text-decoration:underline; }
+  .footer { margin-top:28px; font-size:13px; color:#9ca3af; }
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>AI Builders 日报 · 2026-12-27</h1>
+<h2>X / 推特</h2>
+<div class="item"><h3>Swyx (Latent Space 主播、smol_ai 创始人)</h3><p>Swyx 借 Elon 确认「置顶链接一年多未被降权」这件事，抛出了一个反共识判断：<span class="hl">大多数社交媒体「经验 wisdom」都是 cargo cult</span>。他把各种涨粉玄学比喻成「上次发疯传是因为水星逆行时转了三圈还打了个喷嚏」，并直言与其研究算法玄学，不如始终发出让未来的自己感到骄傲的内容。这句收尾很有他的风格：狮子不在乎绵羊的发帖习惯。他从 2024 年底就开始呼吁关注置顶链接的流量问题，如今得到验证。<a href="https://x.com/swyx/status/2136772170483482774">详情</a></p></div>
+<div class="item"><h3>Boris Cherny (Anthropic Claude Code 负责人)</h3><p>Boris Cherny 分享了一个实用技巧：在<span class="hl">大型 brownfield 代码库</span>上尝试某个有趣的 prompt。推文本身很短，但收获了超过 1000 个赞，说明社区对在存量代码库上用 Claude 做探索性任务的兴趣很高。链接里是他给出的具体 prompt 内容，值得在自有代码库上复现。<a href="https://x.com/bcherny/status/2136982002243101156">详情</a></p></div>
+<div class="item"><h3>Thariq (OpenAI 工程师，前 Anthropic Claude Code 团队)</h3><p>Thariq 分享了一个用来避免 AI 生成「垃圾味」(slop) 的 prompt 写法，这是他近期传播最广的一条：在实现过程中，让模型持续记录所有「不在用户 prompt 里、由模型自己做出的品味与设计决策」，最后连同每个决策考虑过的备选方案一起输出。这条推文拿了 1.4 万赞。他还补充了一个观察：<span class="hl">模型的智能是非线性提升的</span>，六到八个月前他试图让模型在执行任务时同时维护这样一份清单，模型完全做不到，只会盯着眼前的任务；现在则轻松胜任。他认为这是模型能力进化的一个缩影：能同时做多件事了。<a href="https://x.com/trq212/status/2136923689232855137">详情</a></p></div>
+<div class="item"><h3>Guillermo Rauch (Vercel CEO)</h3><p>Rauch 的核心判断是：<span class="hl">AI 时代真正的稀缺能力是把「奇迹」一路做到能上线</span>。大多数人会用 AI 快速造出让他们惊叹的东西，然后很快遗忘、失去兴趣；但没有人告诉你的是，软件的「签收交付」(sign off) 依然极其困难，要上线、维护、抠细节。哪怕是最小的 CLI 程序，其安全和正确性表面积也大得惊人：供应链安全、发布生命周期、追踪史上最动态的安全威胁(他点名 post-quantum cryptography)、还要明确并证明所有不变量。他总结：真正的 alpha 在于产出一个 AI 奇迹并把它完整落地。<a href="https://x.com/rauchg/status/2136922186317496670">详情</a></p></div>
+<div class="item"><h3>Aaron Levie (Box CEO)</h3><p>Levie 给出了一个大胆判断：<span class="hl">技术史上第一次，两支预算和人才相当的团队，产出差距可以拉到 10-20 倍</span>，差异完全来自技术与流程选择。驱动这一差距的是让员工能与 agent 协作的底层技术、工作流和系统：模型与 harness 的选择、测试和 review 代码的方式、并行化 agentic 工作的能力、给 agent 提供正确上下文的能力等。他甚至说，现在光看一个团队的速度就能反推出他们的 tech stack。他给出时间线：2025 年这些差异还只是概念性的，2026 年初现端倪，<span class="hl">2027 年将变得泾渭分明</span>。能从零设计流程是巨大优势，其他人的功课是尽快抄最好团队的最佳实践。<a href="https://x.com/levie/status/2136848546066206939">详情</a></p></div>
+<div class="item"><h3>Nan Yu (OpenAI Codex 团队，前 Linear)</h3><p>Nan Yu 提出一个具体的监管建议：<span class="hl">AI agent 在与用户沟通时应强制披露自己的身份</span>。他表示大多数情况下自己并不介意和 AI 客服对话，但透明应该是强制性的。这个规则对回复型 bot 以及付费内容订阅等场景都有广泛影响。<a href="https://x.com/thenanyu/status/2136891860962693282">详情</a></p></div>
+<div class="item"><h3>Zara Zhang (Follow Builders 作者)</h3><p>Zara Zhang 宣布 2027 年将增加日语输出，开设了新账号 <span class="hl">zarazhangjp</span>，计划用日语分享 AI 使用方法及硅谷正在发生的事。此外她还提醒大家，现在注册她的产品 <span class="hl">Pomelo</span> 可获得 30 美元免费额度(足够做不少东西)，外加免费域名与托管，以及免费将站点连接到自有域名。<a href="https://x.com/zarazhangrui/status/2136992046368121249">详情</a></p></div>
+<p class="footer">由 Follow Builders 技能自动生成 · <a href="https://github.com/zarazhangrui/follow-builders">详情</a></p>
+</div>
+</body>
+</html>
